@@ -16,4 +16,5 @@ In command line if  run command "gradlew pitest" I get exception:
 [[https://github.com/xeland/repo/blob/master/img/Exception.png]]
 
 If remove @NonNull annotation PIT test in Gradle  works fine:
-![](https://github.com/xeland/repo/blob/master/img/Normal.png)
+
+[[https://github.com/xeland/repo/blob/master/img/Normal.png]]
